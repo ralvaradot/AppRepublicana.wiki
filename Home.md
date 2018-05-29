@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>WORKSHOP: Taller de desarrollo de aplicaciones multiplataforma con XAMARIN Forms</title>
+   
 </head>
 <body>
 
-    <h1 id="workshop-taller-de-desarrollo-de-aplicaciones-multiplataforma-con-xamarin-forms">WORKSHOP: Taller de desarrollo de aplicaciones multiplataforma con XAMARIN Forms</h1>
+   #  WORKSHOP: Taller de desarrollo de aplicaciones multiplataforma con XAMARIN Forms
 <ol>
 <li>Abrimos Visual Studio Community Edition y seleccionamos crear un nuevo proyecto móvil multiplataforma</li>
 <li><img src="https://github.com/ralvaradot/AppRepublicana/AppRepublicana/AppRepublicana/Img001.png" alt="Inicio Visual Studio 2017" /></li>
